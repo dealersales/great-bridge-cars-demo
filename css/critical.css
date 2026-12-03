@@ -5,18 +5,9 @@
 /* Great Bridge Cars PHP additions */
 .header-spacer{height:149px;background:hsl(0,0%,7%)}
 @media(max-width: 991.98px){.header-spacer{height:126px}}
-/* Splash / intro loader */
-.loading{position:fixed;top:0;right:0;left:0;bottom:0;background-color:#000;z-index:9999;pointer-events:none;-webkit-transition:opacity 1s ease;transition:opacity 1s ease}
-.loading .content-wrap{height:100vh;height:100dvh;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
-.loading .splash-logo{position:relative;width:min(460px,82vw);max-width:460px;height:auto;opacity:1;-webkit-animation:splash-logo-in 1.1s ease;animation:splash-logo-in 1.1s ease}
-.loading .splash-logo img{display:none;width:100%;height:auto}
-.loading .splash-logo img.active{display:block}
-.loading.loaded{opacity:0}
 /* Skip link */
 .skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#000;color:#fff;padding:.75rem 1.25rem;font-weight:700}
 .skip-link:focus{left:0;color:#fff;text-decoration:none}
-@-webkit-keyframes splash-logo-in{from{opacity:0;-webkit-transform:translateY(14px);transform:translateY(14px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
-@keyframes splash-logo-in{from{opacity:0;-webkit-transform:translateY(14px);transform:translateY(14px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
 /* Header & footer logo image */
 header[id^=header] .logo img{display:block;height:44px;width:auto}
 @media(max-width: 991.98px){header[id^=header] .logo img{height:34px}}
